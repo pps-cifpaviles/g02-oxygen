@@ -1,0 +1,47 @@
+# .github/CODEOWNERS — reparto por roles de un grupo de cinco
+#
+# Cambia cada @usuario por el usuario de GitHub de quien tiene ese rol.
+# Reglas que conviene recordar:
+#  - Si varias líneas coinciden con un fichero, manda la ÚLTIMA.
+#    Por eso va de lo general a lo particular.
+#  - Con varios usuarios en una línea, basta la aprobación de UNO.
+#  - Nadie puede aprobar su propia PR: cada zona tiene dos responsables
+#    (el del rol y el scrum master) para que siempre haya quien revise.
+#  - Todos tienen que tener permiso Write en el repo.
+
+# ---------------------------------------------------------------- Por defecto
+# Lo que no encaje en ninguna zona lo revisa el scrum master.
+*                               @Jenarofg
+
+# --------------------------------------------------------------- Documentación
+# Cualquier Markdown del repo (README, LEEME, guías).
+*.md                            @saracervo19-bit @Jenarofg
+/docs/                          @saracervo19-bit @Jenarofg
+
+# -------------------------------------------------------------------- Frontend
+/Oxygen8/                       @joerikcaser @Jenarofg
+
+# --------------------------------------------------------------------- Backend
+/Oxygen8Service/                @joerikcaser @Jenarofg
+
+# ------------------------------------------------------ Despliegue y seguridad
+/deploy/                        @nelpdi01 @Jenarofg
+/docker/                        @nelpdi01 @Jenarofg
+/compose.yaml                   @nelpdi01 @Jenarofg
+**/Dockerfile                   @nelpdi01 @Jenarofg
+/.gitleaks.toml                 @nelpdi01 @Jenarofg
+/.gitleaksignore                @nelpdi01 @Jenarofg
+/.semgrep/                      @nelpdi01 @Jenarofg
+/sonar-project.properties       @nelpdi01 @Jenarofg
+
+# ------------------------------------------------- Pipeline: con la profesora
+# Quien cambia un workflow puede leer los secretos del despliegue.
+/.github/workflows/             @nelpdi01 @cidinene
+
+# ------------------------------------------------ Proceso del equipo (scrum)
+# Plantillas de issue y de PR.
+/.github/ISSUE_TEMPLATE/        @Jenarofg @saracervo19-bit
+/.github/pull_request_template.md  @Jenarofg @saracervo19-bit
+
+# Este mismo fichero: si no, cualquiera podría quitarse de revisor.
+/.github/CODEOWNERS             @Jenarofg @cidinene
