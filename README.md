@@ -236,3 +236,4 @@ Joerik Jose Caser [joerikcaser https://github.com/joerikcaser]
 ## Licencia y uso
 
 Proyecto docente de ejemplo para clases de DevOps y DevSecOps. Código original de Oxygen: [cidinene/oxygen](https://github.com/cidinene/oxygen).
+<--public Prueba CODEOWNERS documentación -->
