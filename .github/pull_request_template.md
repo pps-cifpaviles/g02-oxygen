@@ -1,17 +1,12 @@
 ## Qué cambia
-
-<!-- Resume el cambio en una o dos frases. -->
-
-## Por qué
-
-<!-- Enlaza el issue: Refs #N (o Closes #N si la PR va a main). -->
+Cierra #
 
 ## Cómo se ha probado
 
-- [ ] Compila en local
-- [ ] El pipeline está en verde
-- [ ] No incluye secretos, `.env` ni credenciales
+- [ ] No añade secretos ni .env
+- [ ] Valida la entrada en la API
+- [ ] Las rutas nuevas usan protect
+- [ ] No devuelve datos de más
+- [ ] Gitleaks, Semgrep y CodeQL en verde
 
-## Seguridad
 
-<!-- ¿El cambio afecta a autenticación, datos de usuarios, dependencias o configuración? Explica cómo. -->
